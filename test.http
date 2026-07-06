@@ -19,11 +19,10 @@ Content-Type: application/json
 
 
 ### 修改学生
-PUT http://localhost:8080/students
+PUT http://localhost:8080/students/3
 Content-Type: application/json
 
 {
-  "id": "3",
   "name": "王五修改后",
   "age": 22,
   "score": 95
